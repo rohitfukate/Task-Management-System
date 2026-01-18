@@ -1,0 +1,58 @@
+# Task Management System – Full Stack Demo
+
+A simple full-stack web application built as part of a demo task to demonstrate backend, frontend, database, and deployment skills.
+
+---
+
+## 🚀 Live Demo
+
+- **Frontend (Next.js):** https://your-frontend-url.vercel.app  
+- **Backend API (Django):** https://your-backend-url.onrender.com/api/tasks/
+
+---
+
+## 🛠 Tech Stack
+
+### Backend
+- Django
+- Django REST Framework
+- PostgreSQL (Supabase)
+- CORS Headers
+
+### Frontend
+- Next.js (React)
+- Axios
+
+### Deployment
+- Backend: Render
+- Frontend: Vercel
+- Database: Supabase (PostgreSQL)
+
+---
+
+## ✨ Features
+
+- Create tasks
+- View all tasks
+- Update tasks
+- Delete tasks
+- RESTful API integration
+- Fully deployed & working UI
+- PostgreSQL database
+
+---
+
+## 📌 API Endpoints
+
+| Method | Endpoint | Description |
+|------|---------|-------------|
+| GET | /api/tasks/ | List all tasks |
+| POST | /api/tasks/ | Create task |
+| PUT | /api/tasks/{id}/ | Update task |
+| DELETE | /api/tasks/{id}/ | Delete task |
+
+---
+
+## 🧩 Project Structure
+
+### Backend
